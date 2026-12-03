@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35820091/README.md)
 # FinanceBot — Rule-Based Personal Finance Assistant
 
 FinanceBot is a portfolio-ready, **rule-based** personal-finance chatbot built with Python and Streamlit.
